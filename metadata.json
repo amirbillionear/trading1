@@ -2,5 +2,7 @@
   "name": "طلایاب SP2L — ربات تحلیل چارت طلا",
   "description": "ربات تحلیل زنده کندل‌های طلا بر اساس استراتژی EMA 20، پول‌بک سه‌گانه و سیگنال SP2L با ارسال هشدار خودکار به تلگرام",
   "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
 }
